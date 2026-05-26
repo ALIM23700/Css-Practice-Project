@@ -1,0 +1,123 @@
+.nav{
+    list-style: none;
+    
+    background-color:black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+   
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.banner{
+    height: 300px;
+    width:100%;
+    margin-top: -15px;
+}
+.card{
+    border: gray solid 1px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    width:25%;
+    border-radius: 15px;
+    box-shadow: black 1px 1px 10px;
+     margin-right: 40px;
+     margin-left: 20px;
+     margin-top: 20px;
+     padding: 40px;
+}
+.card:hover{
+     height: 320px;
+    width:27%;
+
+}
+img{
+    height: 200px;
+    width: 200px;
+}
+.main{
+    display: flex;
+    flex-wrap: 4;    
+   
+}
+.btn{
+    background-color: blue;
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.btn:hover{
+    padding: 12px;
+
+}
+.about1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border:1px black solid;
+    height: 400px;
+    width: 400px;
+     margin-top: 40px;
+     border-radius: 20px;
+     box-shadow: 1px 1px 10px;
+}
+.about2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border:1px black solid;
+    height: 400px;
+    width: 400px;
+    margin-left: 20px;
+    margin-top: 40px;
+      border-radius: 20px;
+      box-shadow: 1px 1px 10px;
+}
+.about-main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.aboutp{
+    margin: 10px;
+    padding: 20px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     border:1px black solid;
+    height: 400px;
+    width: 400px;
+    margin-left: 450px;
+    margin-top: 40px;
+    border-radius: 20px;
+    box-shadow: 1px 1px 10px;
+}
+.input{
+    border-radius: 5px;
+}
+.input2{
+    border-radius: 5px;
+    height:80px;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    height: 200px;
+    width:100%;
+    background-color: black;
+    color: white;
+}
